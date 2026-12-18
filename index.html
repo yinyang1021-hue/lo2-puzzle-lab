@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LO2 / Exact cover explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111b28;color:#f9f7eb;font:16px system-ui}
+main{max-width:990px;margin:auto;padding:4vh 4vw} header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between}small{color:#73dfc4;letter-spacing:.15em;font-weight:700}h1{font-size:clamp(26px,4vw,42px);margin:.25em 0}
+section{background:radial-gradient(ellipse at center,#30435a,#192839);border-radius:18px;overflow:hidden;margin:22px 0;border:1px solid #354458}
+canvas{display:block;width:100%;height:min(53vh,70vw);touch-action:pan-y;cursor:grab}
+nav{padding:16px;background:#1d3041}button,select{font:inherit;border:1px solid #446075;background:#172635;color:inherit;border-radius:10px;padding:.55em .8em;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}input{flex:1;min-width:72px;accent-color:#79e5c9}#status{font-weight:600;color:#91ead5}footer{color:#c0cedc;font-size:14px;justify-content:space-between}a{color:#91ead5}
+@media(max-width:540px){nav{gap:7px;padding:12px}button{font-size:14px}#status{width:100%}}
+</style>
+<main>
+<header><div><small>LO2 / PUZZLE LAB</small><h1>Exact cover explorer</h1></div>
+<label>Board <select id="cases"></select></label></header>
+<section>
+<canvas aria-label="Three-dimensional puzzle board. Drag horizontally to rotate the view."></canvas>
+<nav><button id="prev">Back</button><input type="range" aria-label="Pieces placed" min="0" id="step"><button id="next">Next</button><output id="status" aria-live="polite">Loading…</output></nav>
+</section>
+<footer><span id="stats"></span><a href="https://3dblockpuzzle.com/exact-cover-solver-explained">How exact cover works</a></footer>
+<p id="note">Drag the board to rotate the camera. Each step places one whole piece.</p>
+</main>
+<script type="module" src="viewer.mjs"></script>
+</html>

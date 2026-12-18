@@ -1,0 +1,15 @@
+{
+  "name": "lo2-puzzle-lab",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "bench": "node bench.mjs",
+    "generate": "node generate.mjs"
+  },
+  "dependencies": {
+    "three": "0.175.0"
+  }
+}
